@@ -1,5 +1,5 @@
 ```
-apt install python python-cryptography git
+apt install python python-cryptography git ldd binutils-is-llvm
 git clone https://github.com/cloudpilot-emu/cloudpilot-emu
 cd cloudpilot-emu/server/
 pip install pyinstaller
